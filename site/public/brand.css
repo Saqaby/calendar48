@@ -1,0 +1,50 @@
+/* سلمان الصقعبي — رموز الهوية. انسخ هذا الملف كما هو؛ عدّل مسار fonts/ حسب موضعه */
+@font-face{font-family:'Tajawal';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/Tajawal-400.woff2') format('woff2');}
+@font-face{font-family:'Tajawal';font-style:normal;font-weight:500;font-display:swap;src:url('fonts/Tajawal-500.woff2') format('woff2');}
+@font-face{font-family:'Tajawal';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/Tajawal-700.woff2') format('woff2');}
+@font-face{font-family:'Tajawal';font-style:normal;font-weight:900;font-display:swap;src:url('fonts/Tajawal-900.woff2') format('woff2');}
+:root{
+  --navy:#092239;
+  --blue:#2b7fc0;
+  --blue-text:#2774af;
+  --sky:#79b8e4;
+  --steel:#59646f;
+  --mist:#c3ccd5;
+  --paper:#f2f4f7;
+  --page:#e4ebf1;
+  --white:#ffffff;
+  --bar-short:#9aa7b4;
+  --bar-mid:#4e96c8;
+  --bar-short-negative:#8fa6bc;
+  --on-navy:#c9d8e6;
+  --on-navy-muted:#9fb6c9;
+  --ok-bg:#e7f1f9;
+  --ok-ink:#12507f;
+  --warn-bg:#fbf0e4;
+  --warn-ink:#8a5a16;
+  --bad-bg:#f8e7e7;
+  --bad-ink:#8e2a2a;
+  --space-2:8px;
+  --space-3:12px;
+  --space-4:16px;
+  --space-5:20px;
+  --space-8:32px;
+  --space-14:56px;
+  --radius-sm:8px;
+  --radius-md:14px;
+  --radius-lg:20px;
+  --radius-avatar:26px;
+  --radius-pill:999px;
+  --shadow-hover:0 10px 26px rgba(9,34,57,0.10);
+  --shadow-float:0 6px 22px rgba(9,34,57,0.12);
+  --font-sans:Tajawal, Cairo, "Segoe UI", system-ui, sans-serif;
+}
+html{direction:rtl}
+body{font-family:var(--font-sans);color:var(--navy);background:var(--paper);font-size:17px;line-height:1.9;text-align:right}
+.display{font-size:48px;line-height:1.25;font-weight:900}
+.section-title{font-size:32px;line-height:1.35;font-weight:700}
+.subtitle{font-size:22px;line-height:1.45;font-weight:700}
+.body{font-size:17px;line-height:1.9;font-weight:400}
+.support{font-size:15px;line-height:1.7;font-weight:500}
+.caption{font-size:13px;line-height:1.6;font-weight:400}
+a{color:var(--blue-text)}
