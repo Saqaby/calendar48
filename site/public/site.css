@@ -76,3 +76,6 @@ article .meta{margin-bottom:28px}
  .wide{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.top{position:static}.top .wrap{flex-wrap:wrap;gap:0 12px;padding-block:8px}.top .in{margin-inline-start:auto}.top nav{order:3;width:100%;margin:0;justify-content:space-between}.top nav a{padding:8px 6px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+.noimg{background:var(--navy);aspect-ratio:16/10;display:grid;place-items:center}
+.noimg img{width:84px}
+.wide .noimg{border-radius:20px}

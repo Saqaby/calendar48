@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>لوحة التحكم — سلمان الصقعبي</title>
+<link rel="icon" type="image/svg+xml" href="/img/symbol-color.svg">
+<link rel="stylesheet" href="/brand.css"><link rel="stylesheet" href="admin.css"></head><body>
+<header><div class="wrap"><img src="/img/lockup-horizontal-color.svg" alt="سلمان الصقعبي" height="48">
+<span class="sp"></span><a href="/" target="_blank">عرض الموقع</a><button id="logout" class="b" hidden>خروج</button></div></header>
+<main class="wrap">
+<form id="login" hidden><h1>لوحة التحكم</h1>
+<input type="text" name="username" autocomplete="username" value="admin" hidden>
+<label for="pw">كلمة المرور</label><input id="pw" type="password" autocomplete="current-password" required>
+<button class="b main">دخول</button><p class="err" role="alert"></p></form>
+
+<div id="panel" hidden>
+<div id="drop"><strong>أضف إلى الموقع</strong><p>اسحب الملفات إلى هنا أو اخترها من جهازك. حتى ١٩ ميجابايت للملف.</p>
+<div class="row"><button class="b main" id="pick">رفع ملفات</button><button class="b" data-new="article">كتابة مقال</button><button class="b" data-new="link">إضافة رابط</button></div>
+<input type="file" id="files" multiple hidden></div>
+<div id="up" role="status"></div>
+<div class="tools"><input id="q" type="search" placeholder="ابحث في العنوان والوصف" aria-label="بحث"><select id="fk" aria-label="القسم"><option value="">كل الأقسام</option></select></div>
+<div id="list"></div></div>
+</main>
+
+<dialog id="ed"><form id="f" novalidate><h2 id="edt"></h2>
+<label for="title">العنوان</label><input id="title" maxlength="200">
+<label for="text">الوصف</label><textarea id="text" rows="4" maxlength="2000"></textarea>
+<div data-t="file"><label>الملف</label><div class="row"><span id="fname"></span><button type="button" class="b" id="fbtn">استبدال الملف</button></div><input type="file" id="fin" hidden></div>
+<div data-t="article"><label for="body">نص المقال</label><textarea id="body" rows="14"></textarea><p class="hint">للعنوان الفرعي ابدأ السطر بـ <code>##</code>، وللنقاط بـ <code>-</code>، وللاقتباس بـ <code>&gt;</code>، وللخط العريض <code>**نص**</code>.</p></div>
+<div data-t="link"><label for="url">الرابط</label><input id="url" dir="ltr" inputmode="url" placeholder="https://"><div class="two"><div><label for="action">نص الزر</label><input id="action" maxlength="40" placeholder="افتح الرابط"></div><div><label for="code">الشيفرة المصدرية (اختياري)</label><input id="code" dir="ltr" inputmode="url" placeholder="https://"></div></div></div>
+<label for="kind">القسم</label><select id="kind"></select>
+<label>صورة الغلاف (اختيارية)</label><div class="row"><img id="cov" alt="" hidden><button type="button" class="b" id="cbtn">اختيار صورة</button><button type="button" class="b" id="cdel">إزالة الصورة</button></div><input type="file" id="cin" accept="image/*" hidden>
+<label class="chk"><input type="checkbox" id="published"> ظاهر للزوار</label>
+<p class="err" role="alert"></p>
+<div class="row end"><button class="b main" id="save">حفظ</button><button type="button" class="b" id="cancel">إلغاء</button></div></form></dialog>
+
+<dialog id="del"><h2>حذف نهائي؟</h2><p id="delt"></p><p class="err" role="alert"></p><div class="row end"><button class="b bad" id="delyes">حذف</button><button class="b" id="delhide">إخفاء بدل الحذف</button><button class="b" id="delno">إلغاء</button></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="admin.js"></script></body></html>
